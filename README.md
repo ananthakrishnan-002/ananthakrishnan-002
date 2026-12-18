@@ -5,11 +5,6 @@
   Building intelligent web applications, multi-agent AI workflows, and scalable backend systems from Kottayam, Kerala 🇮🇳
 </p>
 
-<p align="center">
-  <a href="[https://linkedin.com/in/your-profile](https://www.linkedin.com/in/anantha-krishnan-p-329a22389/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:ananthakrishnanp244@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ananthakrishnan-002&color=0e75b6&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
-</p>
 
 ---
 
